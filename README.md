@@ -155,6 +155,7 @@ I have collected some interview experiences of top companies from different reso
 #### For startup internships
 
 - <a href="http://angel.co/" target="_blank">AngelList</a>
+- <a href="https://jobs.hanzilla.co/internships/" target="_blank">Hanzilla Jobs</a> (daily-updated Canadian student internships, co-ops, new grad, junior, and entry-level roles across tech, finance, engineering, business, sciences, and more)
 - <a href="https://www.hellointern.com/" target="_blank">Hello Intern</a>
 - <a href="http://heysuccess.com/" target="_blank">HeySuccess</a>
 - <a href="http://hired.com/" target="_blank">Hired</a>
