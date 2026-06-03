@@ -152,6 +152,9 @@ I have collected some interview experiences of top companies from different reso
 #### Intern Supply 
 - <a href="http://www.intern.supply/" target="_blank">Intern.supply</a>
 
+#### Canada internships and new grad jobs
+- <a href="https://jobs.hanzilla.co/internships/" target="_blank">Hanzilla Jobs</a> - daily-updated Canadian internships, co-ops, new-grad, junior, and entry-level roles across tech, engineering, business, finance, sciences, arts, and other student-friendly fields.
+
 #### For startup internships
 
 - <a href="http://angel.co/" target="_blank">AngelList</a>
